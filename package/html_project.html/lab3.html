@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form</title>
+    <style>
+        body{
+            background: #d9d2d2;
+        }
+        .heading{
+            display: block;
+            width: 50%;
+            text-align: center;
+            text-shadow: 2px 5px 10px;
+           padding: 3px 0px;
+    margin: -6px auto;
+        }
+        .input{
+            font-size: 25px;
+        }
+        input{
+            font-size: 25px;
+            border-radius: 5px;
+
+        }
+        #year{
+            font-size: 20px;
+        }
+        #boxcont{
+            font-size: 25px;
+            width: 100%;
+            border-radius: 10px;
+            margin: 10px auto;
+            height: 250px;
+        }
+        .box{
+            background: #e4b7b7;
+            box-shadow: 5px 5px 10px;
+            display: block;
+            width: 35%;
+            border: 2px solid black;
+            margin: 36px auto;
+            padding: 40px 36px;
+        }
+        .button{
+            background: #5f69dc;
+            display: block;
+           padding: 3px 11px;
+    width: 94px;
+    margin: 5px auto;
+        }
+        .button:hover{
+            cursor: pointer;
+            background: white;
+        }
+        label{
+            font-size: 25px;
+            padding: 2px 2px;
+        }
+    </style>
+</head>
+<body>
+    <form action="">
+    <div class="box">
+        <H1 class="heading">Registration form</H1>
+        <p class="input"><label for="name">Name</label> <input type="text"></p>
+        <p class="input"><h2>Select Gender</h2></p>
+        <p class="input">Male <input type="radio" name="Gender" value="Male"></p>
+        <p class="input">FeMale <input type="radio" name="Gender" value="FeMale"></p>
+        <p class="input">other<input type="radio" name="Gender" value="other"></p>
+        <select name="year" id="year">
+            <option value="year">select year</option>
+            <option value="1st year">1st year</option>
+            <option value="2nd year">2nd year</option>
+            <option value="3rd year">3rd year</option>
+            <option value="4th year">4th year</option>
+        </select>
+        <div class="input">
+            <h3>Select Subject</h3>
+            <input type="checkbox" value="maths" id="maths">
+            <label for="maths">maths</label>
+            <input type="checkbox" value="english" id="english">
+            <label for="english">english</label>
+            <input type="checkbox" value="dsa" id="dsa">
+            <label for="dsa">dsa</label>
+            <input type="checkbox" value="csa" id="csa">
+            <label for="csa">csa</label>
+            <input type="checkbox" value="dss" id="dss">
+            <label for="dss">dss</label>
+        </div>
+        <div class="box2">
+            <textarea name="box" id="boxcont" placeholder="comment"></textarea>
+        </div>
+        <input type="submit" class="button" value="submit">
+    </div>
+    </form>
+</body>
+</html>

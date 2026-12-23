@@ -1,0 +1,20 @@
+<!doctype html>
+<html>
+  <head>
+    <title>JS</title>
+  </head>
+  <body>
+    <input type="number" name="" id="1no" />
+    <input type="number" name="" id="2no" />
+    <button id="bu">Calculate</button>
+    <script>
+      const n1 = document.getElementById("1no");
+      const n2 = document.getElementById("2no");
+      const b = document.getElementById("bu");
+
+      b.addEventListener("click", () => {
+        console.log(parseFloat(n1.value) + parseFloat(n2.value));
+      });
+    </script>
+  </body>
+</html>

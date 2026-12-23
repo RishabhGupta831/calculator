@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        background: rgb(91, 0, 98);
+        color: pink;
+        display: flex;
+        height: 100vh;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        align-items: center;
+      }
+      form {
+        margin: 10px;
+        font-size: 20px;
+        padding: 10px 20px;
+      }
+      button {
+        font-size: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Love Calculator</h1>
+    <div id="parent">
+      <form>
+        <label for="boy">Boy</label>
+        <input type="text" id="boy" name="boy" required />
+        <br />
+        <label for="girl">Girl</label>
+        <input type="text" id="girl" name="girl" required />
+        <br />
+        <br />
+        <button type="submit">Calculate</button>
+      </form>
+      <h2>Result:</h2>
+    </div>
+  </body>
+  <script>
+    const form = document.querySelector("form");
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const boy = document.getElementById("boy");
+      const girl = document.getElementById("girl");
+      const boy_name = boy.value.trim().toLowerCase();
+      const girl_name = girl.value.trim().toLowerCase();
+      const l1 = boy.value.length;
+      const l2 = girl.value.length;
+      if (boy_name == "rishabh" && girl_name == "priyanka") {
+        document.querySelector("h2").textContent =
+          `Match Completed Result:100%💏 Love `;
+      } else if (girl_name == "priyanka") {
+        document.querySelector("h2").textContent =
+          `Match Completed Result:0%🙅‍♂️ 🙅‍♀️ Love`;
+      } else {
+        const result = Math.pow(l1 + l2, 3) % 101;
+        document.querySelector("h2").textContent =
+          `Match Completed Result:${result}% Love`;
+      }
+    });
+  </script>
+</html>

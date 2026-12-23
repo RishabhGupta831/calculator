@@ -1,0 +1,161 @@
+<!doctype html>
+<html>
+  <head>
+    <title>HTML CSS Practical</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <style>
+      body {
+        font-family: Arial;
+        background-color: lightgray;
+      }
+
+      h1 {
+        text-align: center;
+        color: darkblue;
+      }
+
+      .section {
+        background-color: white;
+        width: 90%;
+        margin: 20px auto;
+        padding: 15px;
+      }
+
+      table {
+        border-collapse: collapse;
+        width: 80%;
+        margin: auto;
+      }
+
+      th,
+      td {
+        border: 1px solid black;
+        padding: 10px;
+        text-align: center;
+      }
+
+      th {
+        background-color: lightblue;
+      }
+
+      .india-map {
+        display: block;
+        margin: auto;
+        border: 2px solid black;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="section">
+      <h1 style="color: red">Three Types of CSS</h1>
+
+      <h2>This is Internal CSS</h2>
+
+      <p>This paragraph uses Internal CSS.</p>
+
+      <h3 class="external">This is External CSS</h3>
+
+      <p>CSS can be applied in three ways: Inline, Internal and External.</p>
+    </div>
+
+    <div class="section">
+      <h1>My Timetable</h1>
+
+      <table>
+        <tr>
+          <th>Day</th>
+          <th>9-10</th>
+          <th>10-11</th>
+          <th>11-12</th>
+          <th>12-1</th>
+        </tr>
+
+        <tr>
+          <th>Monday</th>
+          <td>DSA</td>
+          <td>Maths</td>
+          <td>DBMS</td>
+          <td>Break</td>
+        </tr>
+
+        <tr>
+          <th>Tuesday</th>
+          <td>OS</td>
+          <td>DSA</td>
+          <td>Web</td>
+          <td>Break</td>
+        </tr>
+
+        <tr>
+          <th>Wednesday</th>
+          <td>Maths</td>
+          <td>DBMS</td>
+          <td>DSA</td>
+          <td>Break</td>
+        </tr>
+
+        <tr>
+          <th>Thursday</th>
+          <td>Web</td>
+          <td>OS</td>
+          <td>Maths</td>
+          <td>Break</td>
+        </tr>
+
+        <tr>
+          <th>Friday</th>
+          <td>DSA</td>
+          <td>DBMS</td>
+          <td>Web</td>
+          <td>Break</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="section">
+      <h1>India Image Map</h1>
+
+      <p style="text-align: center">Click on a state</p>
+
+      <img
+        src="https://www.mapsofindia.com/images2/india-map.jpg"
+        alt="India Map"
+        width="600"
+        class="india-map"
+        usemap="#india"
+      />
+
+      <map name="india">
+        <area
+          shape="rect"
+          coords="80,180,180,280"
+          href="rajasthan.html"
+          alt="Rajasthan"
+        />
+
+        <area
+          shape="rect"
+          coords="220,280,330,380"
+          href="madhya-pradesh.html"
+          alt="Madhya Pradesh"
+        />
+
+        <area
+          shape="rect"
+          coords="180,380,300,470"
+          href="maharashtra.html"
+          alt="Maharashtra"
+        />
+      </map>
+    </div>
+
+    <div class="section">
+      <h2 style="text-align: center">HTML CSS Practical</h2>
+
+      <p style="text-align: center">Created by Rishabh Gupta</p>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        background: black;
+        color: wheat;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+      button {
+        size: 20px;
+        color: black;
+        margin: 40px;
+        font-size: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="parent">
+      <button id="red" style="background-color: red">red</button>
+      <button id="blue" style="background-color: blue">blue</button>
+      <button id="green" style="background-color: green">green</button>
+      <button id="gray" style="background-color: gray">gray</button>
+      <button id="yellow" style="background-color: yellow">yellow</button>
+    </div>
+  </body>
+  <script>
+    const parent = document.getElementById("parent");
+    parent.addEventListener("click", (e) => {
+      const child = e.target;
+      const body = document.querySelector("body");
+      body.style.backgroundColor = child.id;
+    });
+  </script>
+</html>

@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        width: 100vw;
+        background: rgb(36, 16, 94);
+      }
+      #box {
+        display: flex;
+        flex-direction: column;
+        height: 600px;
+        width: 600px;
+        border: 2px solid rgb(21, 21, 22);
+        border-radius: 30px;
+        background: rgb(24, 15, 49);
+        box-shadow: 8px 8px 10px rgb(22, 22, 25);
+      }
+      .first_row,
+      .second_row,
+      .third_row,
+      .forth_row,
+      .fifth_row {
+        display: flex;
+        height: 80px;
+        width: 580px;
+        margin: 15px 0px 0px 15px;
+        flex-direction: row;
+        justify-content: space-evenly;
+        align-items: center;
+        gap: 20px;
+      }
+      .button {
+        height: 50px;
+        width: 80px;
+        display: flex;
+        font-size: 30px;
+        align-items: center;
+        justify-content: center;
+        background: rgb(41, 41, 77);
+        color: aliceblue;
+        border: 2px solid rgb(104, 104, 246);
+        border-radius: 10px;
+        box-shadow: 2px 2px 5px rgb(140, 140, 249);
+      }
+      .button:hover {
+        cursor: pointer;
+      }
+      #AC {
+        width: 120px;
+      }
+      #equal {
+        width: 120px;
+      }
+      #display {
+        display: block;
+        font-size: 40px;
+        color: aliceblue;
+        background: rgb(10, 10, 57);
+        border: 2px solid rgb(104, 104, 246);
+        width: 550px;
+        height: 100px;
+        border-radius: 20px;
+        margin: 15px 0px 0px 25px;
+        overflow-x: auto;
+        overflow-y: hidden;
+        white-space: nowrap;
+        box-sizing: border-box;
+        box-shadow: 2px 2px 5px rgb(140, 140, 249);
+      }
+      /* Scrollbar width */
+      #display::-webkit-scrollbar {
+        height: 8px;
+      }
+
+      /* Scrollbar background */
+      #display::-webkit-scrollbar-track {
+        background: rgb(36, 16, 94);
+        border-radius: 10px;
+      }
+
+      /* Moving scrollbar part */
+      #display::-webkit-scrollbar-thumb {
+        background: rgb(140, 140, 249);
+        border-radius: 10px;
+      }
+
+      /* Hover effect */
+      #display::-webkit-scrollbar-thumb:hover {
+        background: white;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="box">
+      <div id="display"></div>
+      <div class="first_row">
+        <div class="button" id="7">7</div>
+        <div class="button" id="8">8</div>
+        <div class="button" id="9">9</div>
+        <div class="button" id="+">+</div>
+      </div>
+      <div class="second_row">
+        <div class="button" id="4">4</div>
+        <div class="button" id="5">5</div>
+        <div class="button" id="6">6</div>
+        <div class="button" id="-">-</div>
+      </div>
+      <div class="third_row">
+        <div class="button" id="1">1</div>
+        <div class="button" id="2">2</div>
+        <div class="button" id="3">3</div>
+        <div class="button" id="*">*</div>
+      </div>
+      <div class="forth_row">
+        <div class="button" id="0">0</div>
+        <div class="button" id="00">00</div>
+        <div class="button" id=".">.</div>
+        <div class="button" id="/">/</div>
+      </div>
+      <div class="fifth_row">
+        <div class="button" id="AC">AC</div>
+        <div class="button" id="equal">=</div>
+      </div>
+    </div>
+  </body>
+  <script>
+    let box = document.getElementById("box");
+    box.addEventListener("click", (e) => {
+      e.preventDefault();
+      let target = e.target;
+      if (target.id == "equal") {
+        let element = document.getElementById("display");
+        let sum = eval(element.innerText);
+        element.innerText = sum;
+      } else if (target.id == "AC") {
+        let element = document.getElementById("display");
+        element.innerText = "";
+      } else if (target.id != "display" && target.id != "box") {
+        let value = target.id;
+        let element = document.getElementById("display");
+        element.innerText += value;
+        element.scrollLeft = element.scrollWidth;
+      }
+    });
+  </script>
+</html>

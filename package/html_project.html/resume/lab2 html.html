@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Three Types of CSS</title>
+        <link rel="stylesheet" href="style.css">
+        <style>
+            h2 {
+                color: green;
+                text-align: center;
+            }
+            p {
+                font-size: 18px;
+            }
+            .internal-para {
+                color: purple;
+                font-family: Verdana;
+                font-size: 20px;
+            }
+        </style>
+    </head>
+    <body>
+        <h1 style="color: blue; text-align: center;">Three Types of CSS</h1>
+        <hr>
+        <h2>1. Inline CSS</h2>
+        <p>Inline CSS is written inside the HTML tag using the <b>style</b> attribute.</p>
+        <p style="color: red; font-family: Arial; font-size: 20px;">This paragraph uses Inline CSS — red color, Arial font, 20px size.</p>
+        <h2>2. Internal CSS</h2>
+        <p>Internal CSS is written inside the <b>&lt;style&gt;</b> tag in the <b>&lt;head&gt;</b> section of the HTML page.</p>
+        <p class="internal-para">This paragraph is styled using Internal CSS — purple color, Verdana font, 20px size.</p>
+        <h2>3. External CSS</h2>
+        <p>External CSS is written in a separate CSS file and connected using the <b>&lt;link&gt;</b> tag.</p>
+        <p class="external-para">This paragraph uses External CSS — styled via style.css (orange color, Georgia font).</p>
+        <hr>
+        <h3>Conclusion</h3>
+        <ul>
+            <li>Inline CSS is written inside an HTML tag.</li>
+            <li>Internal CSS is written inside the style tag.</li>
+            <li>External CSS is written in a separate CSS file.</li>
+        </ul>
+    </body>
+</html>

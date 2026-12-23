@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        background: black;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        height: 100vh;
+        align-items: center;
+      }
+      label {
+        margin: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>INCOME-TEX Calculator</h1>
+    <form>
+      <label for="income">INCOME:</label>
+      <input type="text" id="income" value="" />
+      <br />
+      <br />
+      <input type="submit" />
+    </form>
+    <h2>TEX:</h2>
+  </body>
+  <script>
+    const form = document.querySelector("form");
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      let totaltax = 0;
+      const income = document.getElementById("income");
+      const income_value = parseFloat(income.value) * 100000;
+      if (income_value <= 1200000) {
+        totaltax = 0;
+      } else if (income_value <= 1500000) {
+        totaltax += (income_value - 1200000) * 0.15;
+      } else if (income_value <= 2000000) {
+        totaltax += 300000 * 0.15;
+        totaltax += (income_value - 1500000) * 0.2;
+      } else if (income_value <= 2500000) {
+        totaltax += 300000 * 0.15;
+        totaltax += 500000 * 0.2;
+        totaltax += (income_value - 2000000) * 0.25;
+      } else {
+        totaltax += 300000 * 0.15;
+        totaltax += 500000 * 0.2;
+        totaltax += 500000 * 0.25;
+        totaltax += (income_value - 2500000) * 0.3;
+      }
+      document.querySelector("h2").textContent = `TEX:${totaltax}`;
+    });
+  </script>
+</html>

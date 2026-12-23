@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        display: flex;
+        background: black;
+        color: white;
+        align-items: center;
+        text-align: center;
+        justify-content: center;
+        height: 100vh;
+        font-size: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="first">
+      <h1>Honesty is the Best Policy</h1>
+      <button>Random Quote Generator</button>
+    </div>
+  </body>
+  <script>
+    const quotes = [
+      "Dream big, start small, but most importantly, start.",
+      "Your only competition is the person you were yesterday.",
+      "Great things never come from comfort zones.",
+      "Discipline will take you places motivation can't.",
+      "Don't tell people your plans; show them your results.",
+      "Fall seven times, stand up eight.",
+      "The harder you work, the luckier you get.",
+      "Be so good that they can't ignore you.",
+      "A river cuts through rock not because of its power, but because of its persistence.",
+      "Don't stop when you're tired. Stop when you're done.",
+      "Your future is created by what you do today, not tomorrow.",
+    ];
+    const button = document.querySelector("button");
+    const Quote = document.querySelector("h1");
+    button.addEventListener("click", () => {
+      const index = Math.floor(Math.random() * 11);
+      Quote.textContent = quotes[index];
+    });
+  </script>
+</html>
